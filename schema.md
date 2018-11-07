@@ -37,7 +37,7 @@
 |   artist_id     | integer       | not null, indexed|
 |   title       | string        | not null, indexed|
 
-# Artist
+# Artists
 |  Column Name  |   Data Type   |    Details    |
 | ------------- | ------------- | ------------- |
 |    id         | integer       | not null, primary key|
