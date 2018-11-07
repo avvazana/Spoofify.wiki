@@ -29,12 +29,3 @@
 |    id    | integer  | not null, primary key|
 |   artist_id | integer  | not null, indexed|
 |   title     | string  | not null, indexed
-
-
-
-#Songs
-|  Column Name  |   Data Type   |    Details    |
-| ------------- | ------------- | ------------- |
-|      id        | integer      | not null, primary key|
-|   artist_id    | integer      | not null, indexed|
-|      title     | string       | not null, indexed|
