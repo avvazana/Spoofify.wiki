@@ -37,13 +37,6 @@
 |   artist_id     | integer       | not null, indexed|
 |   title       | string        | not null, indexed|
 
-# Albums
-|  Column Name  |   Data Type   |    Details    |
-| ------------- | ------------- | ------------- |
-|    id         | integer       | not null, primary key|
-|   artist_id     | integer       | not null, indexed|
-|   title       | string        | not null, indexed|
-
 # Artist
 |  Column Name  |   Data Type   |    Details    |
 | ------------- | ------------- | ------------- |
