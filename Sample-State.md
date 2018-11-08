@@ -1,39 +1,45 @@
 ```{
   entities: {
-    chirps: {
+    songs: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
-        likerIds: [11, 25]
+        title: "Let it be",
+        albumId: 11,
+        artistId: 1,
+        playlistId: 2
+        song_url: 'www.somethinggoeshere.com'
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-        likerIds: []
+        title: "Otherside",
+        albumId: 12,
+        artistId: 2,
+        playlistId: 3
+        song_url: 'www.somethinggoeshere.com'
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-        likerIds: [25]
+        title: "Evergreen",
+        albumId: 11,
+        artistId: 22,
+        playlistId: 7
+        song_url: 'www.somethinggoeshere.com'
       }
     },
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],
-        likedChirpIds: [1],
-        
+      12: {
+        id: 12,
+        playlistIDs: [20,23]
+        username: "obione",
+        followedArtistIDs: [1, 3],
+        imgUrl: "www.profilePic.com"
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        likedChirpIds: [1, 3],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      22: {
+        id: 22,
+        playlistIDs: [22,6]
+        username: "obitwo",
+        followedArtistIDs: [1, 3],
+        imgUrl: "www.profilePic.com"
       }
     }
   },
