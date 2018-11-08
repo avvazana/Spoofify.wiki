@@ -1,4 +1,5 @@
-```{
+```
+{
   entities: {
     songs: {
       1: {
@@ -52,3 +53,4 @@
   },
   session: { currentUserId: 25 }
 }
+```
