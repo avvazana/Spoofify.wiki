@@ -1,4 +1,4 @@
-#Users
+# Users
 |        id       |  integer |   not null, primary key   |
 |:---------------:|:--------:|:-------------------------:|
 |     username    |  string  |     not null, indexed     |
@@ -9,7 +9,7 @@
 |    created_at   | datetime |          not null         |
 |   updated_at    | datetime |          not null         |
 
-#Playlists
+# Playlists
 |     id     |  integer | not null, primary key |
 |:----------:|:--------:|:---------------------:|
 |   user_id  |  integer |        indexed        |
@@ -18,7 +18,7 @@
 | updated_at | datetime |        not null       |
 
 
-#Song_playlists
+# Song_playlists
 |      id     |  integer | not null, primary key |
 |:-----------:|:--------:|:---------------------:|
 |   song_id   |  integer |        indexed        |
@@ -35,7 +35,7 @@
 | created_at | datetime |        not null       |
 | updated_at | datetime |        not null       | 
 
-#Song-artists
+# Song-artists
 |     id     |  integer | not null, primary key |
 |:----------:|:--------:|:---------------------:|
 |  artist_id |  integer |   not null, indexed   |
@@ -43,7 +43,7 @@
 | created_at | datetime |        not null       |
 | updated_at | datetime |        not null       |
 
-#Albums
+# Albums
 |     id     |  integer | not null, primary key |
 |:----------:|:--------:|:---------------------:|
 |  image_url |  string  |        not null       |
@@ -51,7 +51,7 @@
 | created_at | datetime |        not null       |
 | updated_at | datetime |        not null       |
 
-#Artists
+# Artists
 |     id     |  integer | not null, primary key |
 |:----------:|:--------:|:---------------------:|
 |  artist_id |  integer |   not null, indexed   |
@@ -59,7 +59,7 @@
 | created_at | datetime |        not null       |
 | updated_at | datetime |        not null       |
 
-#Follows
+# Follows
 |     id     |  integer | not null, primary key |
 |:----------:|:--------:|:---------------------:|
 |  artist_id |  integer |   not null, indexed   |
@@ -67,9 +67,9 @@
 | created_at | datetime |        not null       |
 | updated_at | datetime |        not null       |
 
-##Bonus
+## Bonus
 
-#Song_genres
+# Song_genres
 |     id     |  integer | not null, primary key |
 |:----------:|:--------:|:---------------------:|
 |  genre_id  |  integer |   not null, indexed   |
@@ -77,7 +77,7 @@
 | created_at | datetime |        not null       |
 | updated_at | datetime |        not null       |
 
-#Genres
+# Genres
 |     id     |  integer | not null, primary key |
 |:----------:|:--------:|:---------------------:|
 |    title   |  string  |   not null, indexed   |
