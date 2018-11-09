@@ -54,8 +54,8 @@
 ## Artists
 |     id     |  integer | not null, primary key |
 |:----------:|:--------:|:---------------------:|
-|  artist_id |  integer |   not null, indexed   |
-|   song_id  |  integer |   not null, indexed   |
+|    name    |  string  |   not null, indexed   |
+|  image_url |  string  |                       |
 | created_at | datetime |        not null       |
 | updated_at | datetime |        not null       |
 
