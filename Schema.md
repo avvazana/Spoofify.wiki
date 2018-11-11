@@ -60,12 +60,12 @@
 | updated_at | datetime |        not null       |
 
 ## Follows
-|     id     |  integer | not null, primary key |
-|:----------:|:--------:|:---------------------:|
-|  artist_id |  integer |   not null, indexed   |
-|   user_id  |  integer |   not null, indexed   |
-| created_at | datetime |        not null       |
-| updated_at | datetime |        not null       |
+|        id        |  integer | not null, primary key |
+|:----------------:|:--------:|:---------------------:|
+|  followeable_id  |  integer |        not null       |
+| followeable_type |  string  |       not null        |
+|    created_at    | datetime |        not null       |
+|    updated_at    | datetime |        not null       |          
 
 # Bonus
 
