@@ -2,15 +2,15 @@
 
 * Root
   * App
-  * * NavBar (Albums, Artists, Songs, Playlists, New Playlist button)
-  * * SideBar (Search, Home, Library)
-  * * (Main Component)
-  * * MusicPlayer
+    * NavBar (Albums, Artists, Songs, Playlists, New Playlist button)
+    * SideBar (Search, Home, Library)
+    * (Main Component)
+    * MusicPlayer
 
 * /
-** Frontpage
+  * Frontpage
 * /login
-** SessionForm (via LoginFormContainer)
+  * SessionForm (via LoginFormContainer)
 * /signup
-** SessionForm (via SignUpFormContainer)
+  * SessionForm (via SignUpFormContainer)
 * 
