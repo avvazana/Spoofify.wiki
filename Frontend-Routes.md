@@ -7,10 +7,25 @@
    * (Main Component)
    * MusicPlayer
 
+## User Auth
 * /
- * Frontpage
+  * Splash
 * /login
- * SessionForm (via LoginFormContainer)
+  * SessionForm (via LoginFormContainer)
 * /signup
- * SessionForm (via SignUpFormContainer)
-* 
+  * SessionForm (via SignUpFormContainer)
+
+## Main Component (collection, browse, search)
+* /collection/
+  * /collection/albums
+    * AlbumIndex
+  * /collection/artists
+    * ArtistIndex
+  * /collection/songs
+    * SongIndex
+  * /collection/playlists
+    * PlaylistIndex
+* /browse/
+  * 
+* /search/
+  * 
