@@ -12,7 +12,7 @@
 ## Playlists
 |     id     |  integer | not null, primary key |
 |:----------:|:--------:|:---------------------:|
-|   user_id  |  integer |        indexed        |
+| author_id  |  integer |        indexed        |
 |    title   |  string  |   not null, indexed   |
 | created_at | datetime |        not null       |
 | updated_at | datetime |        not null       |
